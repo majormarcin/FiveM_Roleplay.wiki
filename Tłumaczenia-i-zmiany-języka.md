@@ -17,4 +17,8 @@ koniec z racji że na początku otworzyliśmy nawias wygląda następująco
 
 ### Uwaga! Ostatni string powinien również zawierać przecinek
 
-## Znaki specjalne
+## Znaki specjalne i wyrażenia 
+
+### Kolorowanie
+
+
