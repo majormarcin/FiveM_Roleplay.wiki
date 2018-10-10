@@ -20,7 +20,7 @@ Pobieramy [XAMPP](https://www.apachefriends.org/index.html)'a instalujemy jest t
 
 Instalujemy [Visual C++](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) (powinniscie miec) ale jak nie macie to pobierzcie i zainstalujcie
 
-robimy nowy folder na dysku np "FiveMServer" (bez spacji zrobcie  zmiast spacji)
+robimy nowy folder na dysku np "FiveM_Server" (bez spacji zrobcie _ zmiast spacji)
 
 pobieramy najnowszy [FiveM Artifact](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) i wypakowywujemy go do naszego "FiveM_Server"
 
