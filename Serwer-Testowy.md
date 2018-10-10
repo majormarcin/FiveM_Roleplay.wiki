@@ -131,14 +131,14 @@ MySQL
 
 Nastepnie otwieramy Heidi i tworzymy nowe connection
 
+![](https://cdn.discordapp.com/attachments/473812054013116416/499637609773924366/tutututu.png)
+
+i dodajemy nowe polaczenie
+
 > Hostname: 127.0.0.1
 > User: root
 > Password: PUSTE
 > Port: 3306
-
-![](https://cdn.discordapp.com/attachments/473812054013116416/499637609773924366/tutututu.png)
-
-i dodajemy nowe polaczenie
 
 Laczymy sie z baza danych i importujemy wszystkie SQL pliki ktore sa potrzebne do ESX nie bede wam tego tlumaczyl bo to powinniscie umiec... a tez nie chce mi sie tlumaczyc...
 
