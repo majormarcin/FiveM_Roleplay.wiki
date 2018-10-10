@@ -5,11 +5,12 @@ Wszystko jest pod Windows'a jak ktos ma linux'a lub mac'a to sorry :D
 # Intro
 
 Rzeczy ktore potrzebujemy...
-Xampp - do postawienia bazy danych w pare sekund
-Heidi - do podlaczenia sie do bazy danych
-Visual Studio Code - Opcjonalne, do edytowania kodu itp itd
-Visual Studio C++ - Bo inaczej nam serwer sie nie wlaczy
-Z 15min wolnego czasu i troche logiki :)
+
+* Xampp - do postawienia bazy danych w pare sekund
+* Heidi - do podlaczenia sie do bazy danych
+* Visual Studio Code - Opcjonalne, do edytowania kodu itp itd
+* Visual Studio C++ - Bo inaczej nam serwer sie nie wlaczy
+* Z 15min wolnego czasu i troche logiki :)
 
 # Instalacja
 
