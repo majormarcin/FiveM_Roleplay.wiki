@@ -1,7 +1,5 @@
-Written and Edited by [D3v](https://github.com/deviljin112)
+Written and Edited by [D3v](https://github.com/deviljin112) and [MajorMarcin](https://github.com/majormarcin)
 
-For [MajorMarcin](https://github.com/majormarcin)
-
-and [Zelkowski.pl](https://discord.gg/rsbHFTD) community
+For [Zelkowski.pl](https://discord.gg/rsbHFTD) community
 
 [zelkowski.pl](https://zelkowski.pl)
