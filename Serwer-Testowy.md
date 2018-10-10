@@ -146,8 +146,8 @@ Laczymy sie z baza danych i importujemy wszystkie SQL pliki ktore sa potrzebne d
 
 Teraz wracajac do Server.cfg
 
-`endpoint_add_tcp "25.5.15.218:30120"`
-`endpoint_add_udp "25.5.15.218:30120"`
+`endpoint_add_tcp "127.0.0.1:30120"`
+`endpoint_add_udp "127.0.0.1:30120"`
 
 
 `set es_enableCustomData 1`
