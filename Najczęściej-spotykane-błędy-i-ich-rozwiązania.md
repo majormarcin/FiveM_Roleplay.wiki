@@ -4,7 +4,7 @@ Błąd najczęściej wywołany przez admina idiotę który przydzielił komuś b
 Rozwiązanie: 
 
 Ustawić danemu graczowi pracę poprzez wykonanie zapytania w bazie danych w tabeli users (gracz nie może znajdować się podczas tej czynności na serwerze)
-przykładowe zapytanie 
+przykładowe zapytanie gdzie `110000104e2f7ea` to oczywiście hex gracza który ma problem z kontem
 
 `UPDATE `users` SET `job`="unemployed", `job_grade`=0 WHERE `identifier`="steam:110000104e2f7ea"`
 
