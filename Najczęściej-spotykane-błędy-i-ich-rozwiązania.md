@@ -1,5 +1,3 @@
-# Najczęściej spotykane błędy i ich rozwiązania 
-
 1. Niewczytujące się eq gracza i danych o jego postaci (np. kasy, przedmiotów, PRACY)
 Błąd najczęściej wywołany przez admina idiotę który przydzielił komuś błędną pracę lub błędny stopień w danej pracy np unemployed 1 
 
