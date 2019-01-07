@@ -14,27 +14,23 @@ koniec z racji że na początku otworzyliśmy nawias wygląda następująco
 
 `}`
 
+Przykładowy plik
 
-`Locales ['pl'] = {
-	['valid_purchase'] = 'czy napewno chcesz to zakupić?',
-	['yes'] = 'tak (<span style="color: green;">%s $</span>)',
-	['no'] = 'nie',
-	['helmet'] = 'hełm / Czapka',
-	['glasses'] = 'okulary',
-	['mask'] = 'maska',
-	['ears'] = 'akcesoria uszu',
-	['shop'] = 'sklep %s ',
-	['set_unset'] = 'załóż / Zdejmij',
-	['not_enough_money'] = 'nie masz wystarczająco pieniędzy',
-	['press_access'] = 'wciśnij ~INPUT_CONTEXT~ aby otworzyć menu',
-	['accessories_blip'] = 'akcesoria',
-	['no_ears'] = 'nie posiadasz akcesorii uszu',
-	['no_glasses'] = 'nie posiadasz okularów',
-['no_helmet'] = 'nie posiadasz nakrycia głowy',
-['no_mask'] = 'nie posiadasz maski',
-['you_paid'] = 'płacisz ~g~%s $~s~',
+Locales ['en'] = {
+
+    ['valid_purchase'] = 'czy chcesz to kupić?',
+    ['yes'] = 'tak',
+    ['no'] = 'nie',
+    ['helmet'] = 'nakrycie głowy',
+    ['you_paid'] = 'płacisz ~g~%s $~s~',
+
 }
-`
+
+## Używanie tłumaczeń w skrypcie
+Aby wykorzystać string z tłumaczenia w skrypcie używamy wyrażenia wyglądającego tak `_U('tekst')`
+
+np wyrażenie `_U('yes')` w przy polskiej konfiguracji na serwerze zostanie przetłumaczone na `tak`, przy angielskiej na `yes` przy czeskiej `ano` lub francuskiej jako `oui `
+
 
 
 ### Uwaga! Ostatni string powinien również zawierać przecinek
@@ -43,4 +39,9 @@ koniec z racji że na początku otworzyliśmy nawias wygląda następująco
 
 ### Kolorowanie
 
+Kolorowanie tekstu odbywa się poprzez użycie wyrażenia `~pierwsza litera angielskiego koloru~` czyli odpowiednio 
+`~g~` zielony
+`~r~` czerwony
+`~s~` biały
+`~y~` żółty
 
